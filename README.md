@@ -1,6 +1,6 @@
 # Cards (Go)
 
-A small Go project using slices, custom types, methods, file I/O, and tests.
+Go project using slices, custom types, methods, file I/O, and tests.
 
 ## What This Project Does
 
